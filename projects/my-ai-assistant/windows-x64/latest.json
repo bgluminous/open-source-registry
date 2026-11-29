@@ -1,14 +1,14 @@
 {
-  "changelog": "## 新增\n\n- 主窗口「用量统计」可以按设备筛选 ChatGPT 用量，支持多选，也可与其他来源一起查看。\n- 趋势图、来源占比和各来源账单分别显示每台设备的用量。\n  多台所选设备采集到的同一条记录只计入「多设备共有」一次。\n",
-  "downloadUrl": "https://github.com/bgluminous/my-ai-assistant/releases/download/v1.16.0/my-ai-assistant_1.16.0_x64-setup.exe",
+  "changelog": "## 修复\n\n- 同步完成后，用量统计、设置和托盘显示当前界面语言的完成提示。\n",
+  "downloadUrl": "https://github.com/bgluminous/my-ai-assistant/releases/download/v1.16.1/my-ai-assistant_1.16.1_x64-setup.exe",
   "extra": {
     "updater": {
-      "manifestUrl": "https://github.com/bgluminous/my-ai-assistant/releases/download/v1.16.0/updater-windows-x64.json"
+      "manifestUrl": "https://github.com/bgluminous/my-ai-assistant/releases/download/v1.16.1/updater-windows-x64.json"
     }
   },
   "forceUpdate": false,
   "platformCode": "windows-x64",
   "projectCode": "my-ai-assistant",
-  "version": "1.16.0",
-  "versionCode": 10147457
+  "version": "1.16.1",
+  "versionCode": 10147465
 }
