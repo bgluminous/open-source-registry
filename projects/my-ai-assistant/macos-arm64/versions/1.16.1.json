@@ -1,0 +1,14 @@
+{
+  "changelog": "## 修复\n\n- 同步完成后，用量统计、设置和托盘显示当前界面语言的完成提示。\n",
+  "downloadUrl": "https://github.com/bgluminous/my-ai-assistant/releases/download/v1.16.1/my-ai-assistant_1.16.1_aarch64.dmg",
+  "extra": {
+    "updater": {
+      "manifestUrl": "https://github.com/bgluminous/my-ai-assistant/releases/download/v1.16.1/updater-macos-arm64.json"
+    }
+  },
+  "forceUpdate": false,
+  "platformCode": "macos-arm64",
+  "projectCode": "my-ai-assistant",
+  "version": "1.16.1",
+  "versionCode": 10147465
+}
