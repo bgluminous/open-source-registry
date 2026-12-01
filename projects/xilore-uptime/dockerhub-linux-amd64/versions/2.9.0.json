@@ -1,0 +1,12 @@
+{
+  "changelog": "- 新增 Minecraft Java 版、基岩版和泰拉瑞亚游戏监控，通过游戏回包检测在线状态与延迟。\n  支持自动端口与自定义端口，检测结果进入现有历史与告警。\n- 监控与通知的 HTTP 接口契约迁至 [OpenAPI](openapi.json)。",
+  "downloadUrl": "https://hub.docker.com/r/bgluminous/xilore-uptime/tags?name=2.9.0",
+  "extra": {
+    "arch": "amd64"
+  },
+  "forceUpdate": false,
+  "platformCode": "dockerhub-linux-amd64",
+  "projectCode": "xilore-uptime",
+  "version": "2.9.0",
+  "versionCode": 10271361
+}
