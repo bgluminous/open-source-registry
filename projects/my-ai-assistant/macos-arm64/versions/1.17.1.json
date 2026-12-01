@@ -1,0 +1,14 @@
+{
+  "changelog": "## 新增\n\n- Linux x86_64 桌面版支持账户管理、用量统计和本机客户端切换。\n- Linux 托盘菜单可打开账户面板和主窗口。桌面没有托盘时，应用会显示主窗口。\n- Linux 用户可在「关于」中按当前安装格式检查并安装更新。\n- ChatGPT 用量区分标准、Fast 和 Ultrafast，按档位计价，\n  并从本机日志补齐历史档位、同步到其他设备。\n",
+  "downloadUrl": "https://github.com/bgluminous/my-ai-assistant/releases/download/v1.17.1/my-ai-assistant_1.17.1_aarch64.dmg",
+  "extra": {
+    "updater": {
+      "manifestUrl": "https://github.com/bgluminous/my-ai-assistant/releases/download/v1.17.1/updater-macos-arm64.json"
+    }
+  },
+  "forceUpdate": false,
+  "platformCode": "macos-arm64",
+  "projectCode": "my-ai-assistant",
+  "version": "1.17.1",
+  "versionCode": 10148489
+}
