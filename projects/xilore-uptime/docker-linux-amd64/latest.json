@@ -1,12 +1,12 @@
 {
-  "changelog": "- 新增 Minecraft Java 版、基岩版和泰拉瑞亚游戏监控，通过游戏回包检测在线状态与延迟。\n  支持自动端口与自定义端口，检测结果进入现有历史与告警。\n- 监控与通知的 HTTP 接口契约迁至 [OpenAPI](openapi.json)。",
-  "downloadUrl": "https://hub.docker.com/r/bgluminous/xilore-uptime/tags?name=2.9.0",
+  "changelog": "- 构建与运行环境升级到 Node.js 26.14.0 LTS，同步更新服务端依赖、图表库与开发工具。\n  手动部署请先升级 Node.js，再安装依赖并构建。",
+  "downloadUrl": "https://hub.docker.com/r/bgluminous/xilore-uptime/tags?name=2.10.0",
   "extra": {
     "arch": "amd64"
   },
   "forceUpdate": false,
   "platformCode": "docker-linux-amd64",
   "projectCode": "xilore-uptime",
-  "version": "2.9.0",
-  "versionCode": 10271361
+  "version": "2.10.0",
+  "versionCode": 10272385
 }
