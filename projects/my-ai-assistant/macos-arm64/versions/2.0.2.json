@@ -1,0 +1,14 @@
+{
+  "changelog": "## 优化\n\n- 托盘顶部可切换「总览」「账户」和统计日，底部可刷新或打开主窗口。\n- 总览并排显示总 Token 和等价费用，小时图下方可逐行对照模型与来源的用量、费用和占比。\n- 底栏显示数据更新时间、计算状态或 GPT 同步进度，悬停可查看计数和暂停或失败原因。\n",
+  "downloadUrl": "https://github.com/bgluminous/my-ai-assistant/releases/download/v2.0.2/my-ai-assistant_2.0.2_aarch64.dmg",
+  "extra": {
+    "updater": {
+      "manifestUrl": "https://github.com/bgluminous/my-ai-assistant/releases/download/v2.0.2/updater-macos-arm64.json"
+    }
+  },
+  "forceUpdate": false,
+  "platformCode": "macos-arm64",
+  "projectCode": "my-ai-assistant",
+  "version": "2.0.2",
+  "versionCode": 10262161
+}
