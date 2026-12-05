@@ -1,14 +1,14 @@
 {
-  "changelog": "## 升级提示\n\n- 已有 GPT 用量库的设备须在首次打开新版时完成存储升级。四步向导显示转换与校验进度，\n  完成后可查看新旧数据库大小和节省的空间。\n- 选择「另存为历史并优化」可先将整个应用数据目录保存为普通 ZIP。\n  历史包包含账户凭据，请妥善保管。回退旧版时可恢复导出时的数据目录。\n\n## 优化\n\n- 本机采集和跨设备同步共用相同的用量明细，保留设备来源、同步确认和性能采样历史。\n- 统计页、同步设置和托盘可查看 GPT 同步阶段、上传确认条数及下载进度。\n",
-  "downloadUrl": "https://github.com/bgluminous/my-ai-assistant/releases/download/v2.0.0/my-ai-assistant_2.0.0_aarch64.dmg",
+  "changelog": "## 修复\n\n- 修复同一供应商的其他账户结束刷新后，账户刷新按钮有时仍不可用的问题。\n\n## 优化\n\n- 「用量统计」的统计对象超过两行时可展开其余选项，已选项始终可见。\n- 刷新按钮旁显示 GPT 同步状态，悬停、键盘聚焦或轻点可查看详情。\n  统计页、同步设置和托盘使用相同的四阶段进度，失败时保留中断位置和已处理的数量。\n",
+  "downloadUrl": "https://github.com/bgluminous/my-ai-assistant/releases/download/v2.0.1/my-ai-assistant_2.0.1_aarch64.dmg",
   "extra": {
     "updater": {
-      "manifestUrl": "https://github.com/bgluminous/my-ai-assistant/releases/download/v2.0.0/updater-macos-arm64.json"
+      "manifestUrl": "https://github.com/bgluminous/my-ai-assistant/releases/download/v2.0.1/updater-macos-arm64.json"
     }
   },
   "forceUpdate": false,
   "platformCode": "macos-arm64",
   "projectCode": "my-ai-assistant",
-  "version": "2.0.0",
-  "versionCode": 10262145
+  "version": "2.0.1",
+  "versionCode": 10262153
 }
