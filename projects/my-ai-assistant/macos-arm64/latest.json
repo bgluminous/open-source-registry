@@ -1,14 +1,14 @@
 {
-  "changelog": "## 新增\n\n- 托盘总览新增「速度」列，按日显示各模型及档位的估算输出速度和回复正文速度。\n  模型列加宽，悬停速度可查看 Codex 测速口径和有效样本数。\n",
-  "downloadUrl": "https://github.com/bgluminous/my-ai-assistant/releases/download/v2.1.0/my-ai-assistant_2.1.0_aarch64.dmg",
+  "changelog": "## 新增\n\n- OpenCode 工作区的「用量统计」新增模型平均输出速度和首 Token 延迟 P50。\n  托盘可查看所选日期的速度，悬停可查看有效请求数和估算数。\n- 升级后首次同步补齐近 30 天的可用计时。全量备份可保存这些计时，\n  恢复时可补齐已有请求缺失的计时。\n\n## 修复\n\n- 修复 Linux 安装包发布时偶发中断的问题。\n",
+  "downloadUrl": "https://github.com/bgluminous/my-ai-assistant/releases/download/v2.2.1/my-ai-assistant_2.2.1_aarch64.dmg",
   "extra": {
     "updater": {
-      "manifestUrl": "https://github.com/bgluminous/my-ai-assistant/releases/download/v2.1.0/updater-macos-arm64.json"
+      "manifestUrl": "https://github.com/bgluminous/my-ai-assistant/releases/download/v2.2.1/updater-macos-arm64.json"
     }
   },
   "forceUpdate": false,
   "platformCode": "macos-arm64",
   "projectCode": "my-ai-assistant",
-  "version": "2.1.0",
-  "versionCode": 10263169
+  "version": "2.2.1",
+  "versionCode": 10264201
 }
