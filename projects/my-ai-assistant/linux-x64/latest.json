@@ -1,14 +1,14 @@
 {
-  "changelog": "## 新增\n\n- OpenCode 工作区的「用量统计」新增模型平均输出速度和首 Token 延迟 P50。\n  托盘可查看所选日期的速度，悬停可查看有效请求数和估算数。\n- 升级后首次同步补齐近 30 天的可用计时。全量备份可保存这些计时，\n  恢复时可补齐已有请求缺失的计时。\n\n## 修复\n\n- 修复 Linux 安装包发布时偶发中断的问题。\n",
-  "downloadUrl": "https://github.com/bgluminous/my-ai-assistant/releases/download/v2.2.1/my-ai-assistant_2.2.1_amd64.AppImage",
+  "changelog": "## 新增\n\n- 「用量统计」的自定义起止时间可以选到小时。48 小时以内按小时显示，较长时段按天显示。\n- Ubuntu 26.04（GNOME 50）的 deb 和 RPM 安装包附带 AI Assistant Tray 扩展。\n  启用后，单击可在图标旁展开或收起账户面板，双击打开主窗口，右键打开 GNOME 原生菜单。\n- 支持 XEmbed 的 X11 桌面也可单击切换账户面板、双击打开主窗口及右键打开菜单。\n\n## 修复\n\n- 统一 Linux 托盘与启动器的图标，修复 GNOME 顶栏图标的模糊、黑底和留白过宽问题。\n",
+  "downloadUrl": "https://github.com/bgluminous/my-ai-assistant/releases/download/v2.3.0/my-ai-assistant_2.3.0_amd64.AppImage",
   "extra": {
     "updater": {
-      "manifestUrl": "https://github.com/bgluminous/my-ai-assistant/releases/download/v2.2.1/updater-linux-x64.json"
+      "manifestUrl": "https://github.com/bgluminous/my-ai-assistant/releases/download/v2.3.0/updater-linux-x64.json"
     }
   },
   "forceUpdate": false,
   "platformCode": "linux-x64",
   "projectCode": "my-ai-assistant",
-  "version": "2.2.1",
-  "versionCode": 10264201
+  "version": "2.3.0",
+  "versionCode": 10265217
 }
