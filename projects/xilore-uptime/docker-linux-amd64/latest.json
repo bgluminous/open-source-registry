@@ -1,12 +1,12 @@
 {
-  "changelog": "- 构建与运行环境升级到 Node.js 26.14.0 LTS，同步更新服务端依赖、图表库与开发工具。\n  手动部署请先升级 Node.js，再安装依赖并构建。",
-  "downloadUrl": "https://hub.docker.com/r/bgluminous/xilore-uptime/tags?name=2.10.0",
+  "changelog": "- 重新设计管理端、公开状态页、登录页和安装向导，统一明暗主题与站点图标，\n  适配宽度从 393 像素起的手机屏幕。配置 `PUBLIC_SITE_URL` 后可分享公开页预览。\n- 点击「最新延迟」可查看总耗时、网络延迟和服务响应。详情支持分项趋势、平均值、\n  P99 和单次记录展开。服务响应包含请求往返，排除 DNS、建连和 TLS 耗时。\n- 每轮检测重新确认域名解析结果，合并并发查询。HTTP 和 HTTPS 可复用有效连接，\n  手动检测、失败重试和维护结束后的首检会重新建连。\n- 默认启用辅助 Ping，可在系统设置中关闭。没有 Ping 样本时优先显示本次 TCP\n  建连耗时，两种来源分别统计。辅助 Ping 不参与在线判断、告警和总耗时计算。\n- 批量设置通知时，筛选会保留已选监控。提交前可核对总数和筛选外的已选数量。\n- 修复检测时提前删除 7 天前历史的问题。改为每天零点按系统设置清理，\n  默认保留 30 天。此前已被清理的记录无法通过升级恢复。\n- 修复「任意 2xx」仅接受 200 的问题。现在 200 至 299 均视为成功，\n  飞书通知同步显示这项规则。指定具体状态码时仍精确匹配。\n- 正常启动时会为监控和历史记录表添加可空的分项字段。旧记录不回填，\n  缺失值显示为「—」。只读开发模式需要先在可写模式下完成表结构升级。",
+  "downloadUrl": "https://hub.docker.com/r/bgluminous/xilore-uptime/tags?name=2.11.0",
   "extra": {
     "arch": "amd64"
   },
   "forceUpdate": false,
   "platformCode": "docker-linux-amd64",
   "projectCode": "xilore-uptime",
-  "version": "2.10.0",
-  "versionCode": 10272385
+  "version": "2.11.0",
+  "versionCode": 10273409
 }
