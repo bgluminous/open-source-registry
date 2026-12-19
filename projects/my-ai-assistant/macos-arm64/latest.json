@@ -1,14 +1,14 @@
 {
-  "changelog": "## 优化\n\n- 「用量统计」的自定义时段可在同一行设置起止整点，支持日历选择和键盘输入。\n- 「今天」和「昨天」可填入整天的起止时间，「当前整点」可填入正在编辑的时间框。\n",
-  "downloadUrl": "https://github.com/bgluminous/my-ai-assistant/releases/download/v2.3.1/my-ai-assistant_2.3.1_aarch64.dmg",
+  "changelog": "## 新增\n\n- 切换 OpenCode 工作区时，优先使用本机登录。所选客户端还没有对应登录时，\n  助手会校验并保存已有授权，无需在浏览器中手动切换账号。\n- 「用量统计」支持按 GPT-6.3 Astra 标准档和 Fast 档的单价折算费用。\n\n## 修复\n\n- 修复 OpenCode 刚启动时，设备授权尚未就绪导致切换账号报错的问题。\n- 切换后若 OpenCode Desktop 启动失败，助手会尝试恢复原登录，\n  并清理本次通过助手授权新建的登录记录。\n",
+  "downloadUrl": "https://github.com/bgluminous/my-ai-assistant/releases/download/v2.4.0/my-ai-assistant_2.4.0_aarch64.dmg",
   "extra": {
     "updater": {
-      "manifestUrl": "https://github.com/bgluminous/my-ai-assistant/releases/download/v2.3.1/updater-macos-arm64.json"
+      "manifestUrl": "https://github.com/bgluminous/my-ai-assistant/releases/download/v2.4.0/updater-macos-arm64.json"
     }
   },
   "forceUpdate": false,
   "platformCode": "macos-arm64",
   "projectCode": "my-ai-assistant",
-  "version": "2.3.1",
-  "versionCode": 10265225
+  "version": "2.4.0",
+  "versionCode": 10266241
 }
