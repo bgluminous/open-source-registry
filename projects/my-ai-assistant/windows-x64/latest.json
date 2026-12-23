@@ -1,14 +1,14 @@
 {
-  "changelog": "## 新增\n\n- 在「GPT 用量同步」中可以查看本机设备 ID，二次确认后可生成新 ID 并从零统计。\n  操作会清空所有本机 GPT 历史统计，包括尚未上传的记录。服务器数据与原始日志保留。\n- 管理员从支持设备删除的服务器移除设备后，原 ID 无法再同步到该账户。\n  其他 2.5.0 设备同步后会移除该设备的独有用量，保留共享记录。\n  使用 2.4.0 的设备仍能继续同步，已下载的历史会保留在本机。\n",
-  "downloadUrl": "https://github.com/bgluminous/my-ai-assistant/releases/download/v2.5.0/my-ai-assistant_2.5.0_x64-setup.exe",
+  "changelog": "## 新增\n\n- Windows 的「设置 → 客户端」为 Cursor、ChatGPT / Codex、Claude Desktop / Claude Code\n  和 OpenCode 提供「全盘搜索」。可逐层查找所有本地固定磁盘，查看当前盘符、\n  目录层级和已扫描的目录数。取消搜索会保留已找到的路径，点「完成」后保存。\n- ChatGPT / Codex、Claude 和 OpenCode 分别回填桌面版与独立 CLI 的路径，\n  找齐后自动停止。Cursor 可点「搜索下一个」继续查找。\n\n## 修复\n\n- 修复 Windows 10 下「自动搜索」可能找不到 OpenCode Desktop 的问题。\n  只安装桌面版时，助手会识别随附的命令行程序，独立 CLI 路径可以留空。\n",
+  "downloadUrl": "https://github.com/bgluminous/my-ai-assistant/releases/download/v2.6.0/my-ai-assistant_2.6.0_x64-setup.exe",
   "extra": {
     "updater": {
-      "manifestUrl": "https://github.com/bgluminous/my-ai-assistant/releases/download/v2.5.0/updater-windows-x64.json"
+      "manifestUrl": "https://github.com/bgluminous/my-ai-assistant/releases/download/v2.6.0/updater-windows-x64.json"
     }
   },
   "forceUpdate": false,
   "platformCode": "windows-x64",
   "projectCode": "my-ai-assistant",
-  "version": "2.5.0",
-  "versionCode": 10267265
+  "version": "2.6.0",
+  "versionCode": 10268289
 }
