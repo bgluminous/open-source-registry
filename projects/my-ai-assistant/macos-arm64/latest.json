@@ -1,14 +1,14 @@
 {
-  "changelog": "## 新增\n\n- Windows 的「设置 → 客户端」为 Cursor、ChatGPT / Codex、Claude Desktop / Claude Code\n  和 OpenCode 提供「全盘搜索」。可逐层查找所有本地固定磁盘，查看当前盘符、\n  目录层级和已扫描的目录数。取消搜索会保留已找到的路径，点「完成」后保存。\n- ChatGPT / Codex、Claude 和 OpenCode 分别回填桌面版与独立 CLI 的路径，\n  找齐后自动停止。Cursor 可点「搜索下一个」继续查找。\n\n## 修复\n\n- 修复 Windows 10 下「自动搜索」可能找不到 OpenCode Desktop 的问题。\n  只安装桌面版时，助手会识别随附的命令行程序，独立 CLI 路径可以留空。\n",
-  "downloadUrl": "https://github.com/bgluminous/my-ai-assistant/releases/download/v2.6.0/my-ai-assistant_2.6.0_aarch64.dmg",
+  "changelog": "## 优化\n\n- 加快 OpenCode 用量同步。大批明细按时间分段并行拉取，主窗口和托盘同时刷新时，\n  同一工作区会复用正在进行的同步。\n- 日常增量从上次同步截止时间前 30 分钟开始，减少重复下载。每隔 6 小时补查\n  迟到的记录，每隔 24 小时复查近 30 天。补查随下一次联网同步执行。\n- 在「用量统计」手动刷新 OpenCode 后，明细加载完成即可查看。助手会在后台\n  核对官方汇总，核对结果会自动更新。核对失败不影响已同步的明细。\n\n## 修复\n\n- OpenCode 的 `deepseek-v4.1-flash-free` 免费档在内置价格表中按零价计算等价费用，\n  仍完整统计 Token 用量。\n\n## 升级提示\n\n- 升级后首次联网同步 OpenCode 时会复查近 30 天的可用明细，可能比日常刷新耗时更长。\n  已保存的更早记录会保留。\n",
+  "downloadUrl": "https://github.com/bgluminous/my-ai-assistant/releases/download/v2.7.0/my-ai-assistant_2.7.0_aarch64.dmg",
   "extra": {
     "updater": {
-      "manifestUrl": "https://github.com/bgluminous/my-ai-assistant/releases/download/v2.6.0/updater-macos-arm64.json"
+      "manifestUrl": "https://github.com/bgluminous/my-ai-assistant/releases/download/v2.7.0/updater-macos-arm64.json"
     }
   },
   "forceUpdate": false,
   "platformCode": "macos-arm64",
   "projectCode": "my-ai-assistant",
-  "version": "2.6.0",
-  "versionCode": 10268289
+  "version": "2.7.0",
+  "versionCode": 10269313
 }
